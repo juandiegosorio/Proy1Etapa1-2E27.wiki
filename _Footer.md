@@ -5,6 +5,6 @@
 
 ## Integrantes:
 
-### Juan Manuel Ramirez
-### Juan Diego Osorio
-### Daniel Gomez
+### Juan Manuel Ramirez - codigo
+### Juan Diego Osorio - codigo
+### Daniel Gomez - codigo
