@@ -7,9 +7,9 @@
 
 ## Integrantes:
 
-### Juan Manuel Ramirez - codigo
-### Juan Diego Osorio - codigo
-### Daniel Gomez - codigo
+Juan Manuel Ramirez - codigo
+Juan Diego Osorio - codigo
+Daniel Gomez - codigo
 
 
 # [Etapa 1](https://github.com/juandiegosorio/Proy1Etapa1E27/wiki/Proyecto-1:-Etapa-1)
