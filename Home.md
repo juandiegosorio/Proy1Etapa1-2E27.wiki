@@ -2,7 +2,7 @@
 
 ## Descripcion:
 
-### El proyecto busca desarrollar un modelo automatizado para la detección de noticias falsas en política mediante procesamiento de lenguaje natural (NLP) y aprendizaje automático. Utilizando un conjunto de datos con noticias etiquetadas como verdaderas o falsas, se entrenará un modelo que permita clasificar automáticamente la veracidad de nuevos artículos.
+ El proyecto busca desarrollar un modelo automatizado para la detección de noticias falsas en política mediante procesamiento de lenguaje natural (NLP) y aprendizaje automático. Utilizando un conjunto de datos con noticias etiquetadas como verdaderas o falsas, se entrenará un modelo que permita clasificar automáticamente la veracidad de nuevos artículos.
 
 
 ## Integrantes:
