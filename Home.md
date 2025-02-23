@@ -8,7 +8,7 @@
 ## Integrantes:
 
 * Juan Manuel Ramirez - codigo
-* Juan Diego Osorio - codigo
+* Juan Diego Osorio - 202220148
 * Daniel Gomez - codigo
 
 
