@@ -6,7 +6,7 @@
 
 ##  Sección 2 :  Entendimiento y preparación de los datos.
 
-Sección: Carga y Exploración de Datos.
+Sección del Notebook: Carga y Exploración de Datos.
 
 * Detalles sobre la limpieza de datos y manejo de valores nulos.
 
@@ -14,7 +14,7 @@ Sección: Carga y Exploración de Datos.
 
 [Se encuentra a continuacion](https://github.com/juandiegosorio/Proy1Etapa1E27/blob/main/src/Proyecto1_BI.ipynb)
 
-Sección: Preprocesamiento de Texto.
+Sección del Notebook: Preprocesamiento de Texto.
 
 * Proceso de tokenización, lematización y eliminación de stopwords.
 
@@ -24,7 +24,7 @@ Sección: Preprocesamiento de Texto.
 
 ##  Sección 3 :  Modelado y evaluación.
 
-Sección: Entrenamiento y Evaluación de Modelos.
+Sección del Notebook: Entrenamiento y Evaluación de Modelos.
 
 * Implementación de Regresión Logística, Random Forest y XGBoost.
 
@@ -34,7 +34,7 @@ Sección: Entrenamiento y Evaluación de Modelos.
 
 ##  Sección 4 :  Resultados.  
 
-Sección: Análisis de Resultados y Métricas de Desempeño.
+Sección del Notebook: Análisis de Resultados y Métricas de Desempeño.
 
 * Comparación de los modelos en términos de precisión, recall y F1-score.
 
