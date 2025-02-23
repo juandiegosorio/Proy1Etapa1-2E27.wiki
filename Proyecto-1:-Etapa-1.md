@@ -42,6 +42,7 @@ Sección: Análisis de Resultados y Métricas de Desempeño.
 * Justificación de la priorización en la detección de noticias falsas.
 
 [Se encuentra a continuacion](https://github.com/juandiegosorio/Proy1Etapa1E27/blob/main/src/Proyecto1_BI.ipynb)
+
 [El video se encuentra a continuacion](https://www.youtube.com/watch?v=kt-r7zGTEac&ab_channel=DanielGomez)
 
 ##  Sección 5 :  Trabajo en equipo.  
