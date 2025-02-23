@@ -13,12 +13,15 @@ Sección: Carga y Exploración de Datos.
 
 * Explicación sobre la eliminación de duplicados y conversión de fechas.
 
+[Se encuentra a continuacion](https://github.com/juandiegosorio/Proy1Etapa1E27/blob/main/src/Proyecto1_BI.ipynb)
+
 Sección: Preprocesamiento de Texto.
 
 * Proceso de tokenización, lematización y eliminación de stopwords.
 
 * Creación de la matriz TF-IDF y su justificación.
 
+[Se encuentra a continuacion](https://github.com/juandiegosorio/Proy1Etapa1E27/blob/main/src/Proyecto1_BI.ipynb)
 
 ##  Sección 3 :  Modelado y evaluación.
 
@@ -28,7 +31,7 @@ Sección: Entrenamiento y Evaluación de Modelos.
 
 * Comparación de métricas de desempeño y optimización de hiperparámetros.
 
-
+[Se encuentra a continuacion](https://github.com/juandiegosorio/Proy1Etapa1E27/blob/main/src/Proyecto1_BI.ipynb)
 
 ##  Sección 4 :  Resultados.  
 
@@ -38,6 +41,7 @@ Sección: Análisis de Resultados y Métricas de Desempeño.
 
 * Justificación de la priorización en la detección de noticias falsas.
 
+[Se encuentra a continuacion](https://github.com/juandiegosorio/Proy1Etapa1E27/blob/main/src/Proyecto1_BI.ipynb)
 [El video se encuentra a continuacion](https://www.youtube.com/watch?v=kt-r7zGTEac&ab_channel=DanielGomez)
 
 ##  Sección 5 :  Trabajo en equipo.  
