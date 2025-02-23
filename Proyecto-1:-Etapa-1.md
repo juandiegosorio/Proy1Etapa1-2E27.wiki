@@ -7,16 +7,35 @@
 
 ##  Sección 2 :  Entendimiento y preparación de los datos.
 
-Sección 2: Entendimiento y Preparación de los Datos → Sección: Carga y Exploración de Datos.
+Sección: Carga y Exploración de Datos.
 
-Detalles sobre la limpieza de datos y manejo de valores nulos.
+* Detalles sobre la limpieza de datos y manejo de valores nulos.
 
-Explicación sobre la eliminación de duplicados y conversión de fechas.
+* Explicación sobre la eliminación de duplicados y conversión de fechas.
 
+Sección: Preprocesamiento de Texto.
+
+* Proceso de tokenización, lematización y eliminación de stopwords.
+
+* Creación de la matriz TF-IDF y su justificación.
 
 
 ##  Sección 3 :  Modelado y evaluación.
 
+Sección: Entrenamiento y Evaluación de Modelos.
+
+* Implementación de Regresión Logística, Random Forest y XGBoost.
+
+* Comparación de métricas de desempeño y optimización de hiperparámetros.
+
+
+
 ##  Sección 4 :  Resultados.  
+
+Sección: Análisis de Resultados y Métricas de Desempeño.
+
+* Comparación de los modelos en términos de precisión, recall y F1-score.
+
+* Justificación de la priorización en la detección de noticias falsas.
 
 ##  Sección 5 :  Trabajo en equipo.  
