@@ -7,6 +7,14 @@
 
 ##  Sección 2 :  Entendimiento y preparación de los datos.
 
+Sección 2: Entendimiento y Preparación de los Datos → Sección: Carga y Exploración de Datos.
+
+Detalles sobre la limpieza de datos y manejo de valores nulos.
+
+Explicación sobre la eliminación de duplicados y conversión de fechas.
+
+
+
 ##  Sección 3 :  Modelado y evaluación.
 
 ##  Sección 4 :  Resultados.  
