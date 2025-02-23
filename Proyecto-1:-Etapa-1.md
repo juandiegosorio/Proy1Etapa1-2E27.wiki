@@ -1,4 +1,3 @@
-# Prueba
 
 ## Seccion 1 : Documentación del proceso de aprendizaje automático.  
 
