@@ -45,3 +45,6 @@ Sección: Análisis de Resultados y Métricas de Desempeño.
 [El video se encuentra a continuacion](https://www.youtube.com/watch?v=kt-r7zGTEac&ab_channel=DanielGomez)
 
 ##  Sección 5 :  Trabajo en equipo.  
+Se documentaron los roles y tareas realizadas por cada miembro del grupo, el tiempo invertido en cada tarea y los retos enfrentados. Ademas una reflexion, el uso de chatgpt, y referencia
+
+[Se encuentra a continuacion](https://github.com/juandiegosorio/Proy1Etapa1E27/blob/main/data/Trabajo%20en%20equipo.pdf)
