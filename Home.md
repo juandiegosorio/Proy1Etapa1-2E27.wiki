@@ -14,4 +14,4 @@
 
 # [Etapa 1](https://github.com/juandiegosorio/Proy1Etapa1E27/wiki/Proyecto-1:-Etapa-1)
 
-# [Etapa 1](https://github.com/juandiegosorio/Proy1Etapa1-2E27/wiki/Proyecto-1:-Etapa-2)
+# [Etapa 2](https://github.com/juandiegosorio/Proy1Etapa1-2E27/wiki/Proyecto-1:-Etapa-2)
