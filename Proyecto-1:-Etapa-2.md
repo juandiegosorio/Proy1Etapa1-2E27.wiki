@@ -4,6 +4,10 @@
 Sección del Notebook:
 - Ubicación: Esta sección está documentada en la primera parte del notebook, donde se describe todo el proceso de preprocesamiento, vectorización y construcción del modelo, así como la integración con la API para predecir y reentrenar el modelo.
 
+- preprocessor.py - Implementación del preprocesamiento de texto.
+- pipeline.py - Define el pipeline completo, desde el preprocesamiento hasta el modelo.
+- text_pipeline.joblib y xgboost_model.joblib - Los modelos entrenados y guardados.
+
 [Se encuentra a continuacion](https://github.com/juandiegosorio/Proy1Etapa1-2E27/tree/main/etapa2/api)
 
 
