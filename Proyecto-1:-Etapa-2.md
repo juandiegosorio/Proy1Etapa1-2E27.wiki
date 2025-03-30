@@ -35,4 +35,4 @@ Sección del Notebook:
 ##  Sección 4 :  Trabajo en equipo.  
 Se documentaron los roles y tareas realizadas por cada miembro del grupo, el tiempo invertido en cada tarea y los retos enfrentados. Ademas una reflexion, el uso de chatgpt, y referencia
 
-[Se encuentra a continuacion]()
+[Se encuentra a continuacion](https://github.com/juandiegosorio/Proy1Etapa1-2E27/blob/main/etapa2/Trabajo%20en%20equipo%20-Etapa%202.pdf)
