@@ -1,9 +1,7 @@
 ##  Sección 1 :  Proceso de automatización del proceso de preparación de datos, construcción del modelo, persistencia del modelo y acceso por medio de API
 
 Sección del Notebook:
-- Esta en la primera parte del notebook,
-
-
+- Ubicación: Esta sección está documentada en la primera parte del notebook, donde se describe todo el proceso de preprocesamiento, vectorización y construcción del modelo, así como la integración con la API para predecir y reentrenar el modelo.
 
 [Se encuentra a continuacion]()
 
@@ -12,7 +10,8 @@ Sección del Notebook:
 
 ##  Sección 2 :   Desarrollo de la aplicación y justificación.
 
-Sección del Notebook: .
+Sección del Notebook:
+- Ubicación: Esta sección está documentada en la parte del notebook que cubre la interacción con la API y el desarrollo de la aplicación, donde se explica cómo la aplicación web facilita la predicción de noticias falsas y su reentrenamiento.
 
 
 
@@ -21,6 +20,7 @@ Sección del Notebook: .
 ##  Sección 3 :  Resultados.  
 
 Sección del Notebook: 
+- Ubicación: Los resultados obtenidos con el modelo de clasificación XGBoost están en la sección donde se presentan las métricas de desempeño, como precisión, recall y F1-score, además de la matriz de confusión y la visualización de la distribución de clases.
 
 [Se encuentra a continuacion]()
 
