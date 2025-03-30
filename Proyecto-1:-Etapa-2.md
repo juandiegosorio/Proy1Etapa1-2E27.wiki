@@ -4,7 +4,7 @@
 Sección del Notebook:
 - Ubicación: Esta sección está documentada en la primera parte del notebook, donde se describe todo el proceso de preprocesamiento, vectorización y construcción del modelo, así como la integración con la API para predecir y reentrenar el modelo.
 
-[Se encuentra a continuacion]()
+[Se encuentra a continuacion](https://github.com/juandiegosorio/Proy1Etapa1-2E27/tree/main/etapa2/api)
 
 
 
