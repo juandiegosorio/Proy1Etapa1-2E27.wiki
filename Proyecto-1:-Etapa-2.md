@@ -17,7 +17,8 @@ Sección del Notebook:
 
 Sección del Notebook:
 - Ubicación: Esta sección está documentada en la parte del notebook que cubre la interacción con la API y el desarrollo de la aplicación, donde se explica cómo la aplicación web facilita la predicción de noticias falsas y su reentrenamiento.
-
+- app.py - Implementación de la API que conecta la aplicación web con el modelo.
+- Las preguntas a responder estan en la ultima parte del Notebook
 
 
 [Se encuentra a continuacion](https://github.com/juandiegosorio/Proy1Etapa1-2E27/tree/main/etapa2/app)
