@@ -9,6 +9,7 @@ Sección del Notebook:
 - text_pipeline.joblib y xgboost_model.joblib - Los modelos entrenados y guardados.
 
 [Se encuentra a continuacion](https://github.com/juandiegosorio/Proy1Etapa1-2E27/tree/main/etapa2/api)
+
 [NoteBook](https://github.com/juandiegosorio/Proy1Etapa1-2E27/blob/main/etapa2/Etapa2_informe_equipo27.ipynb)
 
 
@@ -22,6 +23,7 @@ Sección del Notebook:
 - Las preguntas a responder estan en la ultima parte del Notebook
 
 [Se encuentra a continuacion](https://github.com/juandiegosorio/Proy1Etapa1-2E27/tree/main/etapa2/app)
+
 [NoteBook](https://github.com/juandiegosorio/Proy1Etapa1-2E27/blob/main/etapa2/Etapa2_informe_equipo27.ipynb)
 
 
