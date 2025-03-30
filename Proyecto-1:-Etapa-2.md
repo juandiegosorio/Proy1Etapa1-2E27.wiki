@@ -16,7 +16,7 @@ Sección del Notebook:
 
 
 
-[Se encuentra a continuacion]()
+[Se encuentra a continuacion](https://github.com/juandiegosorio/Proy1Etapa1-2E27/tree/main/etapa2/app)
 
 ##  Sección 3 :  Resultados.  
 
